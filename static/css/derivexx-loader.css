@@ -1,0 +1,337 @@
+﻿:root {
+  --kewahpips-midnight: #070f26;
+  --kewahpips-navy: #0b1a43;
+  --kewahpips-blue: #0878f9;
+  --kewahpips-cyan: #168bff;
+  --kewahpips-white: #f8fbff;
+}
+
+.derivexx-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 38%, rgba(22, 119, 255, 0.22), transparent 24rem),
+    linear-gradient(145deg, var(--kewahpips-midnight) 0%, var(--kewahpips-navy) 100%);
+  transition: opacity 420ms ease, visibility 420ms ease;
+}
+
+.derivexx-loader.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.derivexx-loader__content {
+  display: flex;
+  width: min(38rem, calc(100vw - 4rem));
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.derivexx-loader__mark {
+  width: min(28rem, 72vw);
+  height: auto;
+  margin-bottom: 2.4rem;
+  border-radius: 1.8rem;
+  filter: drop-shadow(0 2.4rem 4.8rem rgba(22, 139, 255, 0.12));
+  animation: kewahpips-mark-in 800ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.derivexx-loader__status {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--kewahpips-white);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.derivexx-loader__dots {
+  display: inline-flex;
+  gap: 0.45rem;
+}
+
+.derivexx-loader__dots i {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--kewahpips-cyan);
+  box-shadow: 0 0 1.2rem rgba(22, 139, 255, 0.75);
+  animation: kewahpips-pulse 1.2s ease-in-out infinite;
+}
+
+.derivexx-loader__dots i:nth-child(2) {
+  animation-delay: 150ms;
+}
+
+.derivexx-loader__dots i:nth-child(3) {
+  animation-delay: 300ms;
+}
+
+@keyframes kewahpips-mark-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.2rem) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes kewahpips-pulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-0.35rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .derivexx-loader,
+  .derivexx-loader__mark,
+  .derivexx-loader__dots i {
+    animation: none;
+    transition: none;
+  }
+}
+
+.eth-loader {
+  background:
+    radial-gradient(circle at 50% 38%, rgba(22, 119, 255, 0.22), transparent 26rem),
+    linear-gradient(145deg, #070f26 0%, #0b1a43 100%) !important;
+  z-index: 999999 !important;
+}
+
+.eth-loader__mark {
+  width: min(36rem, 78vw) !important;
+  height: auto !important;
+  border: 0 !important;
+  border-radius: 1.8rem !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  margin-bottom: 1.8rem !important;
+}
+
+.eth-loader__ring {
+  display: none !important;
+}
+
+.eth-loader__core {
+  width: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  border: 0 !important;
+  border-radius: 1.8rem !important;
+  background: url("../images/kewahpips-logo.png") center / contain no-repeat !important;
+  box-shadow: none !important;
+  font-size: 0 !important;
+}
+
+.eth-loader__core img,
+.eth-loader__logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1.8rem;
+  object-fit: contain;
+  filter: drop-shadow(0 2rem 4rem rgba(22, 139, 255, 0.12));
+}
+
+.eth-loader__brand {
+  display: none !important;
+}
+
+.eth-loader__domain,
+.eth-loader__status,
+.eth-loader__footnote,
+.eth-loader__progress-pct {
+  color: #f8fbff !important;
+  font-family: Inter, "Segoe UI", Arial, sans-serif !important;
+}
+
+.eth-loader__domain {
+  display: none !important;
+}
+
+.eth-loader__status {
+  margin-top: 0.8rem !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.eth-loader__progress-track {
+  background: rgba(248, 251, 255, 0.12) !important;
+}
+
+.eth-loader__progress-fill {
+  background: linear-gradient(90deg, #0878f9, #168bff) !important;
+  box-shadow: 0 0 1.2rem rgba(22, 139, 255, 0.55);
+}
+
+/* Give the startup screen a clear focal point and more breathing room. */
+.eth-loader__center {
+  width: min(76rem, calc(100vw - 3.2rem)) !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+.eth-loader__mark {
+  width: min(68rem, 92vw) !important;
+  height: auto !important;
+  aspect-ratio: 3 / 2 !important;
+  margin: -0.8rem 0 0.8rem !important;
+  background: url("../images/kewahpips-logo.png") center / contain no-repeat !important;
+  filter: brightness(1.48) contrast(1.06) saturate(1.1) drop-shadow(0 0 1.8rem rgba(22, 139, 255, 0.34));
+  animation: kewahpips-logo-float 4.2s ease-in-out infinite !important;
+}
+
+.eth-loader__mark::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 14% 12%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(22, 139, 255, 0.22), rgba(8, 120, 249, 0.08) 42%, transparent 72%);
+  filter: blur(2.4rem);
+  pointer-events: none;
+}
+
+.eth-loader__core {
+  display: none !important;
+}
+
+.eth-loader__status {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.9rem !important;
+  width: min(46rem, 86vw) !important;
+  margin: 0.4rem 0 1rem !important;
+  text-align: left !important;
+  font-size: 1.1rem !important;
+  letter-spacing: 0.12em !important;
+  opacity: 0.9;
+}
+
+.eth-loader__status::before {
+  content: "";
+  flex: 0 0 0.7rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: #37a1ff;
+  box-shadow: 0 0 1rem rgba(55, 161, 255, 0.75);
+  animation: kewahpips-status-pulse 1.6s ease-in-out infinite;
+}
+
+.eth-loader__progress {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) 4rem !important;
+  align-items: center !important;
+  gap: 1.2rem !important;
+  width: min(46rem, 86vw) !important;
+}
+
+.eth-loader__progress-track {
+  height: 0.65rem !important;
+  border-radius: 999px !important;
+  overflow: hidden !important;
+  background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.09) 0 1px, transparent 1px 1.2rem), rgba(248, 251, 255, 0.11) !important;
+}
+
+.eth-loader__progress-fill {
+  position: relative !important;
+  overflow: hidden !important;
+  border-radius: inherit !important;
+}
+
+.eth-loader__progress-fill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 46%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.46), transparent);
+  transform: translateX(-120%);
+  animation: kewahpips-progress-glint 1.8s ease-in-out infinite;
+}
+
+.eth-loader__progress-pct {
+  display: block !important;
+  margin: 0 !important;
+  text-align: right !important;
+  font-size: 1.2rem !important;
+  letter-spacing: 0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+.eth-loader__footnote {
+  margin-top: 1.6rem !important;
+  opacity: 0.7;
+  font-size: 1rem !important;
+  letter-spacing: 0.16em !important;
+}
+
+@media (max-width: 520px) {
+  .eth-loader__center {
+    padding: 0 !important;
+  }
+
+  .eth-loader__mark {
+    width: min(68rem, 94vw) !important;
+  }
+}
+
+.eth-loader__grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.2;
+  background-image: url("../images/candlestick-flow.svg");
+  background-repeat: repeat;
+  background-size: 52rem 26rem;
+  mask-image: radial-gradient(ellipse 70% 55% at 50% 50%, #000 12%, transparent 100%);
+  animation: kewahpips-candles-drift 24s linear infinite;
+}
+
+@keyframes kewahpips-logo-float {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-0.7rem) scale(1.015); }
+}
+
+@keyframes kewahpips-progress-glint {
+  0% { transform: translateX(-120%); }
+  65%, 100% { transform: translateX(260%); }
+}
+
+@keyframes kewahpips-status-pulse {
+  0%, 100% { opacity: 0.55; transform: scale(0.85); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+
+@keyframes kewahpips-candles-drift {
+  from { background-position: 0 0; }
+  to { background-position: -52rem 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eth-loader__mark,
+  .eth-loader__progress-fill::after,
+  .eth-loader__status::before,
+  .eth-loader__grid::before {
+    animation: none !important;
+  }
+}

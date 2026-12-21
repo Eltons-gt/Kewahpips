@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.vercel/
+/Custom driver not compliant; see https_/
+/isDSTShifted is deprecated. See http_/
+/The implementation of newBlock should be monkey-patched in by blockly.ts.html
+/The implementation of newTrashcan should be monkey-patched in by blockly.ts.html
+/The implementation of newWorkspaceSvg should be monkey-patched in by blockly.ts.html
+/The implementation of populateProcedures should be monkey-patched in by blockly.ts.html

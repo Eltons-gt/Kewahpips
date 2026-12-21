@@ -1,0 +1,94 @@
+:root,
+.theme--light,
+.theme--dark {
+  --brand-success: #0878f9 !important;
+  --brand-green: #0878f9 !important;
+  --text-green: #168bff !important;
+  --text-profit-success: #168bff !important;
+  --purchase-main-1: #0878f9 !important;
+  --purchase-section-1: #0756d8 !important;
+  --status-success: #0878f9 !important;
+  --transparent-success: rgba(8, 120, 249, 0.16) !important;
+  --transparent-success-secondary: rgba(8, 120, 249, 0.1) !important;
+  --gradient-success: linear-gradient(to top, transparent, rgba(8, 120, 249, 0.16)) !important;
+  --gradient-green: linear-gradient(90deg, #0756d8 0%, #168bff 100%) !important;
+  --badge-green: #0878f9 !important;
+
+  --du-brand-green: #0878f9 !important;
+  --du-brand-success: #0878f9 !important;
+  --du-text-profit-success: #168bff !important;
+  --du-purchase-main-1: #0878f9 !important;
+  --du-purchase-section-1: #0756d8 !important;
+  --du-status-success: #0878f9 !important;
+  --du-transparent-success: rgba(8, 120, 249, 0.16) !important;
+  --du-gradient-success: linear-gradient(to top, transparent, rgba(8, 120, 249, 0.16)) !important;
+  --du-gradient-green: linear-gradient(90deg, #0756d8 0%, #168bff 100%) !important;
+  --du-badge-success: #0878f9 !important;
+}
+
+#replication-status,
+#replication-status-msg {
+  color: #168bff !important;
+}
+
+body .free-bots {
+  background:
+    radial-gradient(80% 50% at 10% 0, rgba(22, 139, 255, 0.16), transparent 55%),
+    radial-gradient(60% 40% at 90% 100%, rgba(8, 120, 249, 0.12), transparent 50%),
+    #eff6ff !important;
+}
+
+body .free-bot-card {
+  --premium-glow: #0878f9 !important;
+  --premium-glow-soft: rgba(8, 120, 249, 0.45) !important;
+  background: linear-gradient(165deg, #fff 0%, #eff6ff 100%) !important;
+  border-color: rgba(8, 120, 249, 0.22) !important;
+  box-shadow: 0 8px 28px rgba(8, 86, 216, 0.12) !important;
+}
+
+body .free-bot-card::after {
+  background: linear-gradient(120deg, transparent 0%, #168bff 22%, #bfdbfe 38%, #0878f9 52%, transparent 72%) !important;
+}
+
+body .free-bot-card:hover {
+  box-shadow: 0 16px 40px rgba(8, 120, 249, 0.18), 0 0 0 1px rgba(22, 139, 255, 0.4), 0 0 28px var(--premium-glow-soft) !important;
+}
+
+body .free-bot-card__title {
+  color: #061b4d !important;
+}
+
+body .free-bot-card__title::before {
+  filter: drop-shadow(0 0 6px rgba(22, 139, 255, 0.5)) !important;
+}
+
+body .free-bot-card__rating {
+  display: none !important;
+}
+
+body .free-bot-card__load-btn {
+  background: linear-gradient(135deg, #0756d8, #0878f9 48%, #37a1ff) !important;
+  box-shadow: 0 4px 16px rgba(8, 120, 249, 0.26), 0 0 20px rgba(22, 139, 255, 0.2) !important;
+}
+
+body .free-bot-card__load-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #0878f9, #168bff, #60a5fa) !important;
+  box-shadow: 0 8px 24px rgba(8, 120, 249, 0.4), 0 0 28px rgba(22, 139, 255, 0.28) !important;
+}
+
+.session-summary-check {
+  background: linear-gradient(145deg, #168bff, #0756d8) !important;
+  box-shadow: 0 12px 30px rgba(8, 120, 249, 0.28) !important;
+}
+
+.session-summary-label,
+.session-summary-profit,
+.session-summary-stat-value--won {
+  color: #168bff !important;
+}
+
+.session-summary-continue {
+  background: linear-gradient(135deg, #168bff 0%, #0878f9 55%, #0756d8 100%) !important;
+  color: #fff !important;
+  box-shadow: 0 16px 32px rgba(8, 120, 249, 0.2) !important;
+}
