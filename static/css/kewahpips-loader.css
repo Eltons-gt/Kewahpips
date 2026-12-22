@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --kewahpips-midnight: #070f26;
   --kewahpips-navy: #0b1a43;
   --kewahpips-blue: #0878f9;
@@ -6,7 +6,7 @@
   --kewahpips-white: #f8fbff;
 }
 
-.derivexx-loader {
+.kewahpips-loader {
   position: fixed;
   inset: 0;
   z-index: 999999;
@@ -19,13 +19,13 @@
   transition: opacity 420ms ease, visibility 420ms ease;
 }
 
-.derivexx-loader.is-hidden {
+.kewahpips-loader.is-hidden {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
 }
 
-.derivexx-loader__content {
+.kewahpips-loader__content {
   display: flex;
   width: min(38rem, calc(100vw - 4rem));
   flex-direction: column;
@@ -33,7 +33,7 @@
   text-align: center;
 }
 
-.derivexx-loader__mark {
+.kewahpips-loader__mark {
   width: min(28rem, 72vw);
   height: auto;
   margin-bottom: 2.4rem;
@@ -42,7 +42,7 @@
   animation: kewahpips-mark-in 800ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-.derivexx-loader__status {
+.kewahpips-loader__status {
   display: flex;
   align-items: center;
   gap: 1rem;
@@ -54,12 +54,12 @@
   text-transform: uppercase;
 }
 
-.derivexx-loader__dots {
+.kewahpips-loader__dots {
   display: inline-flex;
   gap: 0.45rem;
 }
 
-.derivexx-loader__dots i {
+.kewahpips-loader__dots i {
   width: 0.55rem;
   height: 0.55rem;
   border-radius: 50%;
@@ -68,11 +68,11 @@
   animation: kewahpips-pulse 1.2s ease-in-out infinite;
 }
 
-.derivexx-loader__dots i:nth-child(2) {
+.kewahpips-loader__dots i:nth-child(2) {
   animation-delay: 150ms;
 }
 
-.derivexx-loader__dots i:nth-child(3) {
+.kewahpips-loader__dots i:nth-child(3) {
   animation-delay: 300ms;
 }
 
@@ -99,9 +99,9 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .derivexx-loader,
-  .derivexx-loader__mark,
-  .derivexx-loader__dots i {
+  .kewahpips-loader,
+  .kewahpips-loader__mark,
+  .kewahpips-loader__dots i {
     animation: none;
     transition: none;
   }
@@ -133,7 +133,7 @@
   aspect-ratio: 1 / 1 !important;
   border: 0 !important;
   border-radius: 1.8rem !important;
-  background: url("../images/kewahpips-logo.png") center / contain no-repeat !important;
+  background: url("../images/kewahpips-logo-transparent.png") center / contain no-repeat !important;
   box-shadow: none !important;
   font-size: 0 !important;
 }
@@ -195,8 +195,8 @@
   height: auto !important;
   aspect-ratio: 3 / 2 !important;
   margin: -0.8rem 0 0.8rem !important;
-  background: url("../images/kewahpips-logo.png") center / contain no-repeat !important;
-  filter: brightness(1.48) contrast(1.06) saturate(1.1) drop-shadow(0 0 1.8rem rgba(22, 139, 255, 0.34));
+  background: url("../images/kewahpips-logo-transparent.png") center / contain no-repeat !important;
+  filter: brightness(1.08) contrast(1.03) drop-shadow(0 0 1.2rem rgba(212, 175, 55, 0.12));
   animation: kewahpips-logo-float 4.2s ease-in-out infinite !important;
 }
 
@@ -346,7 +346,7 @@
   --kewahpips-white: #ffffff;
 }
 
-.derivexx-loader {
+.kewahpips-loader {
   background:
     radial-gradient(circle at 50% 38%, rgba(212, 175, 55, 0.14), transparent 24rem),
     linear-gradient(145deg, #050607 0%, #111111 100%) !important;
@@ -372,7 +372,7 @@ body .eth-loader__grid {
 }
 
 body .eth-loader__mark {
-  filter: brightness(1.48) contrast(1.06) saturate(1.1) drop-shadow(0 0 1.8rem rgba(212, 175, 55, 0.3)) !important;
+  filter: brightness(1.08) contrast(1.03) drop-shadow(0 0 1.2rem rgba(212, 175, 55, 0.12)) !important;
 }
 
 body .eth-loader__mark::before {

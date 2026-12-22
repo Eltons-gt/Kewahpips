@@ -1,4 +1,4 @@
-﻿/**
+/**
  * PAPER ACCOUNT SUPABASE LOGIC - COMPLETE FLOW EXPLANATION
  * 
  * This document explains how paper trading accounts sync to Supabase
@@ -244,7 +244,7 @@ DEBUG: Check Supabase RLS policies are permissive
 // HOW TO VERIFY IT'S WORKING
 // ============================================================================
 
-1. Make a trade on derivexx.com
+1. Make a trade on kewahpips.com
 2. Wait 3-5 seconds
 3. Query Supabase:
    SELECT * FROM trades ORDER BY created_at DESC LIMIT 1;

@@ -4,8 +4,8 @@ const path = require('node:path');
 const clientModule = /(17126\(e,t,i\)\{"use strict";i\.d\(t,\{b:\(\)=>o\}\);var r=i\(62035\);let s=)"[^"\r\n]*"(,o=\(\)=>)/g;
 const oldRedirectFallback = 'o="https://www.georgetowndigitsflow.pro/callback",a=()=>';
 const oldRedirectHostCheck = '("www.georgetowndigitsflow.pro"===e||"georgetowndigitsflow.pro"===e)&&e.startsWith("www.")?o:';
-const redirectFallback = 'o="https://derivexx.com/callback",a=()=>';
-const redirectHostCheck = '("www.derivexx.com"===e||"derivexx.com"===e)?o:';
+const redirectFallback = 'o="https://kewahpips.com/callback",a=()=>';
+const redirectHostCheck = '("www.kewahpips.com"===e||"kewahpips.com"===e)?o:';
 
 function getClientId(env) {
     const names = ['VITE_DERIV_APP_ID', 'NEXT_PUBLIC_DERIV_APP_ID'];
@@ -37,12 +37,12 @@ function configureBundle(bundle, clientId) {
 
     const hasOldRedirect = configuredClient.includes(oldRedirectFallback) &&
         configuredClient.includes(oldRedirectHostCheck);
-    const hasDerivexxRedirect = configuredClient.includes(redirectFallback) &&
+    const haskewahpipsRedirect = configuredClient.includes(redirectFallback) &&
         configuredClient.includes(redirectHostCheck);
-    if (!hasOldRedirect && !hasDerivexxRedirect) {
+    if (!hasOldRedirect && !haskewahpipsRedirect) {
         throw new Error('Expected the existing Deriv OAuth redirect URI configuration in the bundle.');
     }
-    if (hasDerivexxRedirect) return configuredClient;
+    if (haskewahpipsRedirect) return configuredClient;
     return configuredClient
         .replace(oldRedirectFallback, redirectFallback)
         .replace(oldRedirectHostCheck, redirectHostCheck);

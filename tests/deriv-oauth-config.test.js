@@ -33,7 +33,7 @@ test('configured client is returned and stored by the shipped OAuth module', () 
     assert.deepEqual(saved, [['oauth_client_id', clientId], ['oauth_client_id', clientId]]);
 });
 
-test('OAuth callback uses the canonical Derivexx URL for apex and www domains', () => {
+test('OAuth callback uses the canonical kewahpips URL for apex and www domains', () => {
     const configured = configureBundle(bundle, 'test_client_123');
     const moduleCode = configured.match(/62035\(e,t,i\)\{(.*?)\},\d+\(e,t,i\)/s);
     assert.ok(moduleCode);
@@ -52,8 +52,8 @@ test('OAuth callback uses the canonical Derivexx URL for apex and www domains', 
         return exports.xW();
     }
 
-    assert.equal(getRedirectUri('derivexx.com', 'https://derivexx.com'), 'https://derivexx.com/callback');
-    assert.equal(getRedirectUri('www.derivexx.com', 'https://www.derivexx.com'), 'https://derivexx.com/callback');
+    assert.equal(getRedirectUri('kewahpips.com', 'https://kewahpips.com'), 'https://kewahpips.com/callback');
+    assert.equal(getRedirectUri('www.kewahpips.com', 'https://www.kewahpips.com'), 'https://kewahpips.com/callback');
     assert.equal(getRedirectUri('localhost', 'http://localhost:3000'), 'http://localhost:3000/callback');
 });
 
@@ -61,7 +61,7 @@ test('OAuth callback is canonicalized without an App ID build override and is id
     const firstBuild = configureBundle(bundle);
     const secondBuild = configureBundle(firstBuild);
     assert.equal(secondBuild, firstBuild);
-    assert.match(firstBuild, /https:\/\/derivexx\.com\/callback/);
+    assert.match(firstBuild, /https:\/\/kewahpips\.com\/callback/);
     assert.doesNotMatch(firstBuild, /georgetowndigitsflow\.pro/);
 });
 
